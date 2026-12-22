@@ -31,6 +31,16 @@ An IoT clothes-drying monitor built on Raspberry Pi 3 and a DHT11 temperature/hu
 - TCP／TLS
 - LINE Notify
 
+## 未來規劃 Roadmap
+
+此專案未來有機會持續優化開發，規劃方向如下：
+
+- [ ] **更換通知服務**：LINE Notify 已於 2025 年 3 月停止服務，改用 LINE Messaging API 或 Telegram Bot 推播。
+- [ ] **歷史資料與趨勢圖**：將溫濕度資料存入時序資料庫，提供儀表板查看乾燥過程的變化趨勢。
+- [ ] **乾燥時間預估**：依歷史資料與當下溫濕度，預估衣物完全乾燥所需時間。
+- [ ] **異常告警**：感測器斷線或數值異常時主動通知，提升系統可靠度。
+- [ ] **多點監測**：支援多支衣架與多個感測器同時監測。
+
 ## 備註 Note
 
-此為大學專題作品。LINE Notify 已於 2025 年 3 月停止服務，如需重新部署，通知端需改用其他推播服務。
+此為大學課程專案作品。
